@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://tenor.com/ko/view/penguin-pengu-code-coding-typing-gif-7583067593778798133" width="700"/>
+  <img src="https://media.tenor.com/aTx3zLr2HjUAAAAi/penguin-pengu.gif" width="700"/>
 </p>
 
 
