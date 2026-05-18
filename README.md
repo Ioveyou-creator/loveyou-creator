@@ -74,7 +74,7 @@ AI, 음성 인터페이스, 그리고 다양한 툴을 기반으로
 
 ---
 
-![Jinyoung's GitHub stats](https://github-readme-stats.vercel.app/api?username=loveyou-creator&show_icons=true&theme=radical)
+![Jinyoung's GitHub streak](https://github-readme-streak-stats.vercel.app/?user=loveyou-creator&theme=radical)
 ---
 
 ## 🎧 Music
